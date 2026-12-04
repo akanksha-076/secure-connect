@@ -1,6 +1,6 @@
 # Secure Connect and Communication Platform
 
-Web Dev III - Lab 4
+Web Dev III - Assignment 4
 
 ## Features
 - Signup and login with bcrypt password hashing
